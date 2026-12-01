@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+<rect width="1120" height="760" fill="#0D1117"/>
+<text x="48" y="52" font-family="'Noto Sans SC',sans-serif" font-size="30" fill="#F0F6FC" font-weight="600">掉进 (initramfs) 之后，先看它报什么</text>
+<text x="48" y="82" font-family="'Noto Sans SC',sans-serif" font-size="16" fill="#8B949E" text-anchor="start">三种情况的修法完全不同，敲错命令比不修更危险</text>
+<rect x="400" y="110" width="320" height="62" rx="4" fill="#161B22" stroke="#F85149" stroke-width="1.8"/>
+<text x="560.0" y="147.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#F0F6FC" text-anchor="middle" font-weight="600">卡在 BusyBox (initramfs) 提示符</text>
+<path d="M560,172 L560,200" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<polygon points="555,191 565,191 560,200" fill="#8B949E"/>
+<rect x="48" y="205" width="320" height="92" rx="4" fill="#161B22" stroke="#D29922" stroke-width="1.8"/>
+<text x="208.0" y="249.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#C9D1D9" text-anchor="middle" font-weight="600">① 提示 requires a manual fsck</text>
+<text x="208.0" y="273.0" font-family="'JetBrains Mono',monospace" font-size="15" fill="#8B949E" text-anchor="middle">根分区元数据不一致</text>
+<rect x="400" y="205" width="320" height="92" rx="4" fill="#161B22" stroke="#D29922" stroke-width="1.8"/>
+<text x="560.0" y="249.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#C9D1D9" text-anchor="middle" font-weight="600">② 提示 ALERT! UUID=… does not exist</text>
+<text x="560.0" y="273.0" font-family="'JetBrains Mono',monospace" font-size="15" fill="#8B949E" text-anchor="middle">根设备没找到</text>
+<rect x="752" y="205" width="320" height="92" rx="4" fill="#161B22" stroke="#8B949E" stroke-width="1.8"/>
+<text x="912.0" y="249.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#C9D1D9" text-anchor="middle" font-weight="600">③ 没有任何提示，只有提示符</text>
+<text x="912.0" y="273.0" font-family="'JetBrains Mono',monospace" font-size="15" fill="#8B949E" text-anchor="middle">往上翻，多半同 ① 或 ②</text>
+<path d="M560,172 L560,190" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<path d="M208,190 L912,190" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<path d="M208,190 L208,203" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<polygon points="203,194 213,194 208,203" fill="#8B949E"/>
+<path d="M560,190 L560,203" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<polygon points="555,194 565,194 560,203" fill="#8B949E"/>
+<path d="M912,190 L912,203" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<polygon points="907,194 917,194 912,203" fill="#8B949E"/>
+<rect x="48" y="345" width="320" height="108" rx="4" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+<text x="208.0" y="397.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#F0F6FC" text-anchor="middle" font-weight="600">fsck -y /dev/sda2</text>
+<text x="208.0" y="421.0" font-family="'JetBrains Mono',monospace" font-size="15" fill="#8B949E" text-anchor="middle">跑完 exit 继续启动</text>
+<rect x="400" y="345" width="320" height="108" rx="4" fill="#161B22" stroke="#3FB950" stroke-width="1.8"/>
+<text x="560.0" y="397.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#F0F6FC" text-anchor="middle" font-weight="600">mdadm --assemble --scan</text>
+<text x="560.0" y="421.0" font-family="'JetBrains Mono',monospace" font-size="15" fill="#8B949E" text-anchor="middle">lvm vgchange -ay → exit</text>
+<rect x="752" y="345" width="320" height="108" rx="4" fill="#161B22" stroke="#8B949E" stroke-width="1.8"/>
+<text x="912.0" y="397.0" font-family="'Noto Sans SC',sans-serif" font-size="19" fill="#C9D1D9" text-anchor="middle" font-weight="600">先拍照存档</text>
+<text x="912.0" y="421.0" font-family="'JetBrains Mono',monospace" font-size="15" fill="#8B949E" text-anchor="middle">别乱敲，按报错定位</text>
+<path d="M208,297 L208,341" stroke="#3FB950" stroke-width="1.6" fill="none"/>
+<polygon points="203,332 213,332 208,341" fill="#3FB950"/>
+<path d="M560,297 L560,341" stroke="#3FB950" stroke-width="1.6" fill="none"/>
+<polygon points="555,332 565,332 560,341" fill="#3FB950"/>
+<path d="M912,297 L912,341" stroke="#8B949E" stroke-width="1.6" fill="none"/>
+<polygon points="907,332 917,332 912,341" fill="#8B949E"/>
+<rect x="48" y="500" width="1024" height="86" rx="4" fill="#0F1A12" stroke="#3FB950" stroke-width="1.4"/>
+<text x="72" y="530" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="#C9D1D9" text-anchor="start">判据：blkid 能列出 root= 后面那个 UUID 对应的分区 → 是 ①；列不出来 → 是 ②</text>
+<text x="72" y="560" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="#8B949E" text-anchor="start">fsck 修完必须看到 FILE SYSTEM WAS MODIFIED，否则没修成，别急着 exit</text>
+<rect x="48" y="606" width="1024" height="86" rx="4" fill="#1A1410" stroke="#D29922" stroke-width="1.4"/>
+<text x="72" y="638" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="#C9D1D9" text-anchor="start">根因几乎都是同一条：非正常断电让 ext4 脏掉，而系统默认只检查、不自动修</text>
+<text x="72" y="666" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="#8B949E" text-anchor="start">治本 = 内核参数加 fsck.repair=yes，让它下次自己修（见正文第五节）</text>
+<text x="48" y="742" font-family="'Noto Sans SC',sans-serif" font-size="14" fill="#6E7681">图按本人一次真实故障整理，设备名为示意</text>
+</svg>

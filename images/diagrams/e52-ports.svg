@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1215" viewBox="0 0 1200 1215">
+<rect width="1200" height="1215" fill="#0D1117"/>
+<text x="60.0" y="58.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="39.0" fill="#F0F6FC" text-anchor="start" font-weight="600">海尔博越 E52-L031 · 接口与参数</text>
+<text x="60.0" y="92.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#8B949E" text-anchor="start" font-weight="400">J3355 / 4G / 千兆网口 / USB 3.0 ×2 + USB 2.0 ×4 / msata + 2.5 寸盘位</text>
+<polygon points="550.0,244.0 564.0,258.0 564.0,428.0 550.0,414.0" fill="#0A0E13" stroke="#3A4149"/>
+<polygon points="80.0,150.0 550.0,244.0 550.0,414.0 80.0,320.0" fill="#161B22" stroke="#3A4149" stroke-width="1.6"/>
+<text x="102.0" y="194.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16.9" fill="#8B949E" text-anchor="start" font-weight="400">Haier</text>
+<polygon points="330.0,266.0 376.0,275.2 376.0,299.2 330.0,290.0" fill="#1F3A5F" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="336.0,275.2 364.0,280.8 364.0,288.8 336.0,283.2" fill="#4C87C7" stroke="none" stroke-width="0"/>
+<text x="353.0" y="286.6" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.0" fill="#9ECBFF" text-anchor="middle" font-weight="400">SS</text>
+<polygon points="392.0,278.4 438.0,287.6 438.0,311.6 392.0,302.4" fill="#1F3A5F" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="398.0,287.6 426.0,293.2 426.0,301.2 398.0,295.6" fill="#4C87C7" stroke="none" stroke-width="0"/>
+<text x="415.0" y="299.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.0" fill="#9ECBFF" text-anchor="middle" font-weight="400">SS</text>
+<circle cx="480.0" cy="308.0" r="13" fill="#0E1419" stroke="#3A4149" stroke-width="1.4"/>
+<circle cx="480.0" cy="308.0" r="5" fill="#2B3540" stroke="none" stroke-width="1.4"/>
+<circle cx="520.0" cy="316.0" r="13" fill="#0E1419" stroke="#3A4149" stroke-width="1.4"/>
+<circle cx="520.0" cy="316.0" r="5" fill="#2B3540" stroke="none" stroke-width="1.4"/>
+<text x="315.0" y="452.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="23.4" fill="#F0F6FC" text-anchor="middle" font-weight="600">正面（前面板）</text>
+<polygon points="580.0,700.0 594.0,714.0 594.0,884.0 580.0,870.0" fill="#0A0E13" stroke="#3A4149"/>
+<polygon points="80.0,600.0 580.0,700.0 580.0,870.0 80.0,770.0" fill="#161B22" stroke="#3A4149" stroke-width="1.6"/>
+<polygon points="102.0,662.4 156.0,673.2 156.0,707.2 102.0,696.4" fill="#22303C" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="176.0,681.2 216.0,689.2 216.0,715.2 176.0,707.2" fill="#22303C" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="238.0,695.6 282.0,704.4 282.0,726.4 238.0,717.6" fill="#22303C" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="244.0,704.8 270.0,710.0 270.0,716.0 244.0,710.8" fill="#0E1419" stroke="none" stroke-width="0"/>
+<polygon points="290.0,706.0 334.0,714.8 334.0,736.8 290.0,728.0" fill="#22303C" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="296.0,715.2 322.0,720.4 322.0,726.4 296.0,721.2" fill="#0E1419" stroke="none" stroke-width="0"/>
+<polygon points="342.0,716.4 386.0,725.2 386.0,747.2 342.0,738.4" fill="#22303C" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="348.0,725.6 374.0,730.8 374.0,736.8 348.0,731.6" fill="#0E1419" stroke="none" stroke-width="0"/>
+<polygon points="394.0,726.8 438.0,735.6 438.0,757.6 394.0,748.8" fill="#22303C" stroke="#3A4149" stroke-width="1.4"/>
+<polygon points="400.0,736.0 426.0,741.2 426.0,747.2 400.0,742.0" fill="#0E1419" stroke="none" stroke-width="0"/>
+<polygon points="458.0,733.6 508.0,743.6 508.0,777.6 458.0,767.6" fill="#223C33" stroke="#3FB950" stroke-width="1.4"/>
+<circle cx="542.0" cy="768.4" r="15" fill="#0E1419" stroke="#3A4149" stroke-width="1.4"/>
+<text x="330.0" y="892.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="23.4" fill="#F0F6FC" text-anchor="middle" font-weight="600">背面（后面板）</text>
+<circle cx="384.0" cy="260.8" r="11" fill="#0D1117" stroke="#58A6FF" stroke-width="1.6"/>
+<text x="384.0" y="265.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#58A6FF" text-anchor="middle" font-weight="600">1</text>
+<circle cx="480.0" cy="282.0" r="11" fill="#0D1117" stroke="#8B949E" stroke-width="1.6"/>
+<text x="480.0" y="286.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#8B949E" text-anchor="middle" font-weight="600">2</text>
+<circle cx="129.0" cy="653.8" r="11" fill="#0D1117" stroke="#8B949E" stroke-width="1.6"/>
+<text x="129.0" y="658.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#8B949E" text-anchor="middle" font-weight="600">3</text>
+<circle cx="196.0" cy="671.2" r="11" fill="#0D1117" stroke="#8B949E" stroke-width="1.6"/>
+<text x="196.0" y="675.7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#8B949E" text-anchor="middle" font-weight="600">4</text>
+<circle cx="326.0" cy="699.2" r="11" fill="#0D1117" stroke="#D29922" stroke-width="1.6"/>
+<text x="326.0" y="703.7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#D29922" text-anchor="middle" font-weight="600">5</text>
+<circle cx="483.0" cy="724.6" r="11" fill="#0D1117" stroke="#3FB950" stroke-width="1.6"/>
+<text x="483.0" y="729.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#3FB950" text-anchor="middle" font-weight="600">6</text>
+<circle cx="542.0" cy="742.4" r="11" fill="#0D1117" stroke="#8B949E" stroke-width="1.6"/>
+<text x="542.0" y="746.9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.6" fill="#8B949E" text-anchor="middle" font-weight="600">7</text>
+<circle cx="96" cy="491" r="9" fill="none" stroke="#58A6FF" stroke-width="1.4"/>
+<text x="96.0" y="495.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#58A6FF" text-anchor="middle" font-weight="600">1</text>
+<text x="120.0" y="496.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#3FB950" text-anchor="start" font-weight="400">USB 3.0 ×2（蓝色，5000 Mbps）—— 硬盘盒插这里</text>
+<circle cx="96" cy="525" r="9" fill="none" stroke="#8B949E" stroke-width="1.4"/>
+<text x="96.0" y="529.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#8B949E" text-anchor="middle" font-weight="600">2</text>
+<text x="120.0" y="530.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#C9D1D9" text-anchor="start" font-weight="400">3.5mm 音频 ×2（耳机 / 麦克风）</text>
+<circle cx="96" cy="925" r="9" fill="none" stroke="#8B949E" stroke-width="1.4"/>
+<text x="96.0" y="929.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#8B949E" text-anchor="middle" font-weight="600">3</text>
+<text x="120.0" y="930.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#C9D1D9" text-anchor="start" font-weight="400">VGA ×1（D-Sub 15 针）</text>
+<circle cx="96" cy="959" r="9" fill="none" stroke="#8B949E" stroke-width="1.4"/>
+<text x="96.0" y="963.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#8B949E" text-anchor="middle" font-weight="600">4</text>
+<text x="120.0" y="964.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#C9D1D9" text-anchor="start" font-weight="400">HDMI ×1</text>
+<circle cx="96" cy="993" r="9" fill="none" stroke="#D29922" stroke-width="1.4"/>
+<text x="96.0" y="997.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#D29922" text-anchor="middle" font-weight="600">5</text>
+<text x="120.0" y="998.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#C9D1D9" text-anchor="start" font-weight="400">USB 2.0 ×4（黑色，480 Mbps）—— 别插这里</text>
+<circle cx="96" cy="1027" r="9" fill="none" stroke="#3FB950" stroke-width="1.4"/>
+<text x="96.0" y="1031.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#3FB950" text-anchor="middle" font-weight="600">6</text>
+<text x="120.0" y="1032.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#C9D1D9" text-anchor="start" font-weight="400">RJ45 千兆网口（1000 Mbps）</text>
+<circle cx="96" cy="1061" r="9" fill="none" stroke="#8B949E" stroke-width="1.4"/>
+<text x="96.0" y="1065.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.3" fill="#8B949E" text-anchor="middle" font-weight="600">7</text>
+<text x="120.0" y="1066.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="19.5" fill="#C9D1D9" text-anchor="start" font-weight="400">DC 电源孔（随机 12V 适配器）</text>
+<rect x="60" y="1068" width="1080" height="118" rx="4" fill="#1C2430" stroke="#3A4149"/>
+<text x="84.0" y="1102.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="18.2" fill="#8B949E" text-anchor="start" font-weight="400">处理器</text>
+<text x="206.0" y="1102.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="18.2" fill="#C9D1D9" text-anchor="start" font-weight="400">Intel Celeron J3355 双核双线程（部分批次 J3455 四核）</text>
+<text x="84.0" y="1132.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="18.2" fill="#8B949E" text-anchor="start" font-weight="400">内存 / 网络</text>
+<text x="206.0" y="1132.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="18.2" fill="#C9D1D9" text-anchor="start" font-weight="400">4 GB 板载不可换 / 千兆 RJ45 ×1，另有 M.2 无线网卡位</text>
+<text x="84.0" y="1162.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="18.2" fill="#8B949E" text-anchor="start" font-weight="400">存储 / 尺寸</text>
+<text x="206.0" y="1162.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="18.2" fill="#C9D1D9" text-anchor="start" font-weight="400">msata 固态位 + SATA 2.5 寸盘位 / 约 210 × 90 × 30 mm</text>
+<text x="60.0" y="1199.0" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="15.6" fill="#8B949E" text-anchor="start" font-weight="400">注：接口位置按实机规格绘制；蓝色为 USB 3.0，黑色为 USB 2.0</text>
+</svg>
